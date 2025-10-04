@@ -1,0 +1,66 @@
+@font-face {
+    font-family: dr;
+    src: url("Headstone DEMO.ttf");
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+   height: 100%;
+    width: 100%;
+    font-family: Arial, sans-serif;
+    font-weight: 100px;
+    background-image: url("https://img.republicworld.com/all_images/vivo-v60e-1759312397437-16_9.webp");
+    background-size: cover;
+    background-position: center;
+
+}
+#nav{
+    display: flex;
+    height: 30px;
+    width: 100%;
+    justify-content:space-around;
+    align-items:flex-start;
+    gap:20px;
+    padding: 40px;
+}
+#nav h6{
+    font-family:sans-serif ;
+    color: white;
+    font-weight: 10px;
+    font-size: large;
+    color: #ffff;
+    font-family:dear;
+}
+#nav h1{
+    color:white;
+    font-family: dr;
+}
+#box{
+    color:#ffff;
+    height: 200px;
+    width: 200px;
+    margin-right: 40px;
+    margin-top: 40px;
+    padding-top: 200px;
+    padding-left: 300px;
+    
+}
+#box>h1{
+    height: 40px;
+    width: 200px;
+    font-family: dr;
+}
+#box >h3{
+    height: 20px;
+    width: 200px;
+    font-family: dr;
+}
+#box>h4{
+    height: 80px;
+    width: 200px;
+    font-family: dr;
+}
